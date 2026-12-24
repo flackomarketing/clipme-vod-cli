@@ -1,0 +1,47 @@
+{
+  "name": "clipme-vod",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to validate Kick, Twitch, and YouTube VOD URLs, calculate 2027 AI stream clipping credit math, and generate pre-filled ClipMe request links.",
+  "type": "module",
+  "main": "./lib/index.mjs",
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
+  "bin": {
+    "clipme-vod": "./bin/clipme-vod.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "kick",
+    "twitch",
+    "youtube-live",
+    "ai-video-clipper",
+    "opusclip-alternative",
+    "vod",
+    "stream-clipper",
+    "clipme",
+    "cli"
+  ],
+  "author": "CLIPME LLC",
+  "license": "MIT",
+  "homepage": "https://clipme.com/request",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flackomarketing/clipme-vod-cli.git",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/flackomarketing/clipme-vod-cli/issues"
+  }
+}

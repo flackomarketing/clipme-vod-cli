@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=77.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipme-vod"
+version = "1.0.0"
+description = "Zero-dependency Python CLI to validate Kick, Twitch, and YouTube VOD URLs, calculate 2027 AI stream clipping credit math, and generate pre-filled ClipMe request links."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+  { name = "CLIPME LLC" }
+]
+keywords = [
+  "kick",
+  "twitch",
+  "youtube-live",
+  "ai-video-clipper",
+  "opusclip-alternative",
+  "vod",
+  "stream-clipper",
+  "clipme",
+  "cli"
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Utilities"
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://clipme.com/request"
+Repository = "https://github.com/flackomarketing/clipme-vod-cli"
+Issues = "https://github.com/flackomarketing/clipme-vod-cli/issues"
+Partner = "https://whop.com/clipme-ef57/"
+
+[project.scripts]
+clipme-vod = "clipme_vod.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
